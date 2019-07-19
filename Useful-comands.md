@@ -1,9 +1,9 @@
-Travis & Heroku deployment:
+# Travis & Heroku deployment:
 
-# Heroku has an API key that we need to encrypt to link to Travis. The key can be regenerated in case of hacking 
+Heroku has an API key that we need to encrypt to link to Travis. The key can be regenerated in case of hacking 
 * travis encrypt $(heroku auth:token) # it encrypts the Heroku key and prints it in the command line
 * travis encrypt $(heroku auth:token) --add deploy.api_key # upadtes .yml file with the encrypted key.
 
-# Script, create and migrate database and tables
+Script, create and migrate database and tables
 
 
